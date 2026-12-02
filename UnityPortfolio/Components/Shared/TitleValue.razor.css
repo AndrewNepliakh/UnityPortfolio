@@ -1,0 +1,21 @@
+.horizontal-container
+{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: flex-start;
+}
+
+.v-title
+{
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}

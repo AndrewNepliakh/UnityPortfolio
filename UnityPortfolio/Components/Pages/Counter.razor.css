@@ -1,0 +1,37 @@
+.vertical-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.horizontal-container {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: flex-start;
+}
+
+.v-title{
+    font-size: 26px; 
+    font-weight: bold
+}
+
+.negative-warning {
+    color: red;
+    line-height: 1;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}
+
+.invalid-input {
+    color: red;
+    border: 1px solid red;
+    background-color: #ffe5e5;
+}

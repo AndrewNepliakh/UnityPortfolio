@@ -1,0 +1,142 @@
+﻿@using UnityPortfolio.Models
+@using UnityPortfolio.Components.Shared
+
+@page "/counter"
+@rendermode InteractiveServer
+
+@inject CounterModel _counter;
+
+<PageTitle>Counter</PageTitle>
+
+<h1>Counter</h1>
+
+<div class="vertical-container" style="margin-bottom: 10px">
+    
+    <div style="display: flex; flex-direction: row; gap: 5px; align-items: flex-start">
+        <NumberInput @bind-Value="_negativeThresholdInput" 
+                     InputClass="@GetThresholdInputClass(_negativeThresholdInput, false)"/>
+        <NumberInput @bind-Value="_positiveThresholdInput" 
+                     InputClass="@GetThresholdInputClass(_positiveThresholdInput, true)"/>
+    </div>
+    
+    <ActionButton Title="Set threshold"
+                  Disabled="@(!IsThresholdInputValid)"
+                  OnClick="SetMaxMinThreshold"></ActionButton>
+</div>
+
+<div class="vertical-container">
+    <NumberInput @bind-Value="_inputValue"></NumberInput>
+    <ActionButton Title="Set count"
+                  Disabled="@(!int.TryParse(_inputValue, out _))"
+                  OnClick="@SetCount"></ActionButton>
+</div>
+
+<div class="vertical-container" style="margin-top: 15px; margin-bottom: @(_counter.Count < 0 ? "15px" : "41px")">
+    
+    <TitleValue Title="Threshold range:" Value="@($"{_counter.NegativeThreshold}, {_counter.PositiveThreshold}")"/>
+    <TitleValue Title="Current count:" Value="@_counter.Count.ToString()" ValueClass="@GetCountClass()"/>
+
+    @if (_counter.Count < 0)
+    {
+        <span id="negative-warning" class="negative-warning">Negative count!</span>
+    }
+</div>
+
+<div class="vertical-container">
+    <ActionButton Title="Increase"
+                  Disabled="@(_counter.Count >= _counter.PositiveThreshold)"
+                  OnClick="@IncrementCount"></ActionButton>
+    
+    <ActionButton Title="Decrease"
+                  Disabled="@(_counter.Count <= _counter.NegativeThreshold)"
+                  OnClick="@DecreaseCount"></ActionButton>
+    
+    <ActionButton Title="Reset"
+                  Disabled="@(_counter.Count == 0)"
+                  OnClick="@ResetCount"></ActionButton>
+</div>
+
+@code {
+
+    private string _inputValue = string.Empty;
+
+    private string _positiveThresholdInput =  string.Empty;
+
+    private string _negativeThresholdInput = string.Empty;
+
+    private bool IsThresholdInputValid =>
+        int.TryParse(_positiveThresholdInput, out var positive) &&
+        int.TryParse(_negativeThresholdInput, out var negative) &&
+        positive > 0 && negative < 0;
+
+    protected override void OnInitialized()
+    {
+        UpdateThresholdInputs();
+    }
+
+    private void IncrementCount()
+    {
+        _counter.Increment();
+    }
+
+    private void DecreaseCount()
+    {
+        _counter.Decrement();
+    }
+
+    private void ResetCount()
+    {
+        _counter.Reset();
+    }
+
+    private void SetCount()
+    {
+        if (!int.TryParse(_inputValue, out var inputValue)) return;
+
+        _counter.SetCount(inputValue);
+        _inputValue = string.Empty;
+    }
+
+    private void SetMaxMinThreshold()
+    {
+        if (!IsThresholdInputValid) return;
+        
+        _counter.SetPositiveThreshold(int.Parse(_positiveThresholdInput));
+        _counter.SetNegativeThreshold(int.Parse(_negativeThresholdInput));
+
+        ResetThresholdInputs();
+    }
+
+    private void UpdateThresholdInputs()
+    {
+        _positiveThresholdInput = _counter.PositiveThreshold.ToString();
+        _negativeThresholdInput = _counter.NegativeThreshold.ToString();
+    }
+
+    private void ResetThresholdInputs()
+    {
+        _positiveThresholdInput = string.Empty;
+        _negativeThresholdInput = string.Empty;
+    }
+
+    private string GetCountClass()
+    {
+        return _counter.Count switch
+        {
+            > 0 => "positive",
+            < 0 => "negative",
+            _ => string.Empty
+        };
+    }
+    
+    private string GetThresholdInputClass(string input, bool isPositive)
+    {
+        if (string.IsNullOrEmpty(input)) return string.Empty;
+
+        if (!int.TryParse(input, out var value)) return "invalid-input";
+
+        var isValid = isPositive ? value > 0 : value < 0;
+
+        return isValid ? string.Empty : "invalid-input";
+    }
+}

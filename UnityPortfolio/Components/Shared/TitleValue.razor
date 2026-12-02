@@ -1,0 +1,16 @@
+<div class="horizontal-container">
+    <span class="v-title">@Title</span>
+    <span class="v-title @ValueClass">@Value</span>
+</div>
+
+@code
+{
+    [Parameter]
+    public string Title {get; set;} = string.Empty;
+    
+    [Parameter]
+    public string Value {get; set;} = string.Empty;
+
+    [Parameter] 
+    public string ValueClass { get; set; } = string.Empty;
+}

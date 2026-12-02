@@ -1,0 +1,22 @@
+@using System.Collections.Specialized
+
+<button class="btn btn-primary" 
+        disabled="@Disabled" 
+        onclick="@OnClickHandler">@Title</button>
+
+@code 
+{
+    [Parameter] 
+    public string Title { get; set; } = string.Empty;
+
+    [Parameter] 
+    public bool Disabled { get; set; }
+
+    [Parameter] 
+    public EventCallback OnClick { get; set; }
+
+    private async Task OnClickHandler()
+    {
+        await OnClick.InvokeAsync();
+    }
+}

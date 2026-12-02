@@ -1,0 +1,21 @@
+<input type="text" 
+       class="@InputClass"
+       value="@Value" 
+       @oninput="InputHandler"/>
+
+@code{
+
+    [Parameter] 
+    public string Value { get; set; } = string.Empty;
+    
+    [Parameter]
+    public string InputClass { get; set; } = string.Empty;
+
+    [Parameter] 
+    public EventCallback<string> ValueChanged { get; set; }
+
+    private async Task InputHandler(ChangeEventArgs args)
+    {
+        await ValueChanged.InvokeAsync(args.Value?.ToString() ?? string.Empty);
+    }
+}

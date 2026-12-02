@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=d620a728_002Dad3d_002D4e06_002Db5fa_002Dfef5bc2a516e/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Increment_IncreasesCountByOne" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;Project Location="/Users/nepliakhandrii/RiderProjects/UnityPortfolio/UnityPortfolio.Tests" Presentation="&amp;lt;UnityPortfolio.Tests&amp;gt;" /&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=f45915f5_002Dee89_002D4049_002Db84f_002D25f334a4a14c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="NegativeWarning_VisibilityDependsOnCount" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;Project Location="/Users/nepliakhandrii/RiderProjects/UnityPortfolio/UnityPortfolio.Tests" Presentation="&amp;lt;UnityPortfolio.Tests&amp;gt;" /&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
