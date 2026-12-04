@@ -1,0 +1,19 @@
+.info-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 24px;
+}
+
+.info-row-label {
+    width: 240px;
+    font-weight: 400;
+    font-size: 24px;
+    color: #64748B;
+}
+
+.info-row-value {
+    font-weight: 400;
+    font-size: 24px;
+    color: #293746;
+}

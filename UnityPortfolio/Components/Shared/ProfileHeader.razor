@@ -1,0 +1,12 @@
+<div class="profile-header">
+    <span class="profile-header-full-name">@FullName</span>
+    <span class="profile-header-job-title">@JobTitle</span>
+</div>
+
+@code {
+    [Parameter] 
+    public string FullName { get; set; } = string.Empty;
+    
+    [Parameter] 
+    public string JobTitle { get; set; } = string.Empty;
+}

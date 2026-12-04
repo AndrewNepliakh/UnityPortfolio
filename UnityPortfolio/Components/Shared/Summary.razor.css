@@ -1,0 +1,19 @@
+.summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.summary-text {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    color: #293746;
+}
+
+.summary-text-title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #293746;
+}
