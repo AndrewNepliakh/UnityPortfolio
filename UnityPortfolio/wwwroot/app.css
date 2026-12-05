@@ -25,6 +25,7 @@
     --plask-color-hover: #D3E2F2;
     --text-primary-color: #293746;
     --text-secondary-color: #64748B;
+    --text-transparent-color: #D5D5D5;
 }
 
 html, body {

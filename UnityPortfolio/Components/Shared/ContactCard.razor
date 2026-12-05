@@ -1,0 +1,51 @@
+@using Microsoft.JSInterop
+@inject IJSRuntime JS
+
+<div class="contact-card-container">
+    @if (IsLink)
+    {
+        <a class="contact-card" href="@Link" target="_blank" rel="noopener noreferrer">
+            @CardContent
+        </a>
+    }
+    else
+    {
+        <button class="contact-card" type="button" @onclick="CopyValue">
+            @CardContent
+        </button>
+    }
+</div>
+
+@code {
+
+    [Parameter] public string Title { get; set; } = string.Empty;
+    [Parameter] public string Value { get; set; } = string.Empty;
+    [Parameter] public string IconPath { get; set; } = string.Empty;
+    [Parameter] public bool IsLink { get; set; }
+    [Parameter] public string Link { get; set; } = string.Empty;
+
+    private RenderFragment CardContent => @<text>
+                                               <img class="contact-icon" src="@IconPath" alt="Contact icon"/>
+                                               <div class="contact-card-info">
+                                                   <span class="content-card-title">@Title</span>
+                                                   <span class="content-card-value">@Value</span>
+                                               </div>
+                                               @if (IsLink)
+                                               {
+                                                   <span class="link-icon"></span>
+                                               }
+                                               else
+                                               {
+                                                   <span class="copy-text">COPY</span>
+                                               }
+                                           </text>;
+
+    private async Task CopyValue()
+    {
+        if (IsLink)
+            return;
+
+        await JS.InvokeVoidAsync("navigator.clipboard.writeText", Value);
+    }
+
+}

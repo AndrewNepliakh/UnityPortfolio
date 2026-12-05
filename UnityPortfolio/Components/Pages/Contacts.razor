@@ -1,4 +1,5 @@
 @page "/contacts"
+@rendermode InteractiveServer
 @using UnityPortfolio.Components.Shared
 
 <PageTitle>Contacts</PageTitle>
@@ -6,4 +7,11 @@
 <div class="contacts">
     <SectionTitle Value="Contacts"/>
     <Divider/>
+    <ContactCard Title="Phone" Value="+380684864150" IconPath="images/Phone.svg"/>
+    <ContactCard Title="Email" Value="andriinepliakh@gmail.com" IconPath="images/Mail.svg"/>
+    <ContactCard Title="LinkedIn" Value="View profile" IconPath="images/Linkedin.svg" 
+                 IsLink="true" Link="https://www.linkedin.com/in/andrew-nepliakh-305669129/"/> 
+    <ContactCard Title="GitHub" Value="View profile" IconPath="images/GitHub.svg" 
+                 IsLink="true" Link="https://github.com/AndrewNepliakh"/>
+    <ContactCard Title="Telegram" Value="@@kikozg" IconPath="images/Telegram.svg"/>
 </div>

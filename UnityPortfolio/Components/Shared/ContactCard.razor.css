@@ -1,0 +1,72 @@
+.contact-card-container {
+    width: 100%;
+}
+
+.contact-card-container ::deep .contact-card {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 44px;
+    padding: 24px;
+    align-items: center;
+    background-color: var(--plask-color);
+    border-radius: var(--plask-border-radius);
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    text-align: left;
+    font-family: inherit;
+}
+
+    .contact-card-container ::deep .contact-card:hover {
+        background-color: var(--plask-color-hover);
+    }
+
+.contact-card-info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+}
+
+.content-card-title {
+    font-weight: 700;
+    font-size: 28px;
+    color: var(--text-primary-color);
+}
+
+.content-card-value {
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--text-secondary-color);
+}
+
+.copy-text {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--text-transparent-color);
+}
+
+    .contact-card-container ::deep .contact-card:hover .copy-text {
+        color: var(--text-primary-color);
+    }
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    color: var(--text-primary-color);
+}
+
+.link-icon {
+    width: 32px;
+    height: 32px;
+    mask-image: url('/images/LinkIcon.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    background-color: var(--text-transparent-color);
+}
+
+    .contact-card-container ::deep .contact-card:hover .link-icon {
+        background-color: var(--text-primary-color);
+    }
