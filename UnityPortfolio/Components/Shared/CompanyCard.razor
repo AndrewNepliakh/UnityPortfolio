@@ -1,9 +1,15 @@
 <div class="company-card-container">
-    <NavLink class="company-card">
-        <span class="company-card-company-name">@CompanyName</span>
-        <span class="company-card-period">@Period</span>
-        <span class="company-card-job-title">@JobTitle</span>
-        <span class="company-card-description">@Description</span>
+    <NavLink class="company-card" href="@Link" target="_blank" rel="noopener noreferrer">
+        <div class="company-card-text-block">
+            <span class="company-card-company-name">@CompanyName</span>
+            <span class="company-card-period">@Period</span>
+            <span class="company-card-job-title">@JobTitle</span>
+            <span class="company-card-description">@Description</span>
+        </div>
+        <div class="right-bar">
+            <img class="company-icon"src="@IconLink" alt="Company icon"/>
+            <span class="link-icon"></span>
+        </div>
     </NavLink>
 </div>
 
@@ -12,4 +18,6 @@
     [Parameter] public string Period { get; set; } = string.Empty;
     [Parameter] public string JobTitle { get; set; } = string.Empty;
     [Parameter] public string Description { get; set; } = string.Empty;
+    [Parameter] public string Link { get; set; } = string.Empty;
+    [Parameter] public string IconLink { get; set; } = string.Empty;
 }

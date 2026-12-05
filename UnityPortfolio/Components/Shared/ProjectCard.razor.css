@@ -20,19 +20,11 @@
     transition: none;
 }
 
-.project-card-container ::deep .project-card:focus,
-.project-card-container ::deep .project-card:active,
-.project-card-container ::deep .project-card.active {
-    background-color: var(--plask-color);
-    transition: none;
-}
-
 .project-description-container {
     display: flex;
     flex-direction: column;
     width: 100%;
     gap: 10px;
-    padding: 10px;
 }
 
 .project-card-project-name {
@@ -70,4 +62,5 @@
 .project-image{
     width: 180px;
     height: 180px;
+    border-radius: var(--plask-border-radius);
 }

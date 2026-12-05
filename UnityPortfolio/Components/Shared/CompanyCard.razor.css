@@ -4,7 +4,8 @@
 
 .company-card-container ::deep .company-card {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
     width: 100%;
     gap: 16px;
     padding: 24px;
@@ -19,13 +20,12 @@
         background-color: var(--plask-color-hover);
         transition: none;
     }
-    
-    .company-card-container ::deep .company-card:focus,
-    .company-card-container ::deep .company-card:active, 
-    .company-card-container ::deep .company-card.active {
-        background-color: var(--plask-color);
-        transition: none;
-    }
+
+.company-card-text-block {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
 
 .company-card-company-name {
     font-weight: 700;
@@ -48,8 +48,8 @@
 
 .company-card-description {
     font-weight: 400;
-    font-size: 24px;
-    color: var(--text-primary-color);
+    font-size: 20px;
+    color: var(--text-secondary-color);
 }
 
 .company-card-period,
@@ -57,4 +57,33 @@
 .company-card-description 
 {
     line-height: 34px;
+}
+
+.right-bar {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    justify-content: space-between;
+}
+
+.link-icon {
+    width: 32px;
+    height: 32px;
+    mask-image: url('/images/LinkIcon.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    background-color: var(--text-transparent-color);
+    align-self: flex-end;
+}
+
+    .company-card-container ::deep .company-card:hover .link-icon {
+        background-color: var(--text-primary-color);
+    }
+
+.company-icon {
+    width: 64px;
+    height: 64px;
+    align-self: flex-start;
+    border-radius: var(--plask-border-radius);
 }

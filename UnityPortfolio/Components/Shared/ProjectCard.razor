@@ -1,16 +1,17 @@
 <div class="project-card-container">
-    <NavLink class="project-card">
-        <img class="project-image" src="images/ProjectIcon.png" alt="Project icon">
+    <NavLink class="project-card" href="@ProjectLink" target="_blank" rel="noopener noreferrer">
+        <img class="project-image" src="@ProjectIcon" alt="Project icon">
         <div class="project-description-container">
             <span class="project-card-project-name">@ProjectName</span>
             <span class="project-card-platform">@Platform</span>
             <span class="project-card-description">@Description</span>
-            <span class="project-card-project-link">@ProjectLink</span>
+            <span class="project-card-project-link">View Project ↗</span>
         </div>
     </NavLink>
 </div>
 
 @code {
+    [Parameter] public string ProjectIcon { get; set; } = string.Empty;
     [Parameter] public string ProjectName { get; set; } = string.Empty;
     [Parameter] public string Platform { get; set; } = string.Empty;
     [Parameter] public string Description { get; set; } = string.Empty;
