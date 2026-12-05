@@ -20,6 +20,8 @@ main {
     flex: 1;
     padding: 60px;
     background-color: #ffffff;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 .sidebar{

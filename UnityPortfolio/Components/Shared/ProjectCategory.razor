@@ -1,0 +1,12 @@
+<div class="project-category">
+    <span class="section-title">@SectionTitle</span>
+    
+   @ChildContent
+   
+</div>
+
+@code{
+    
+    [Parameter] public string SectionTitle { get; set; } = string.Empty;
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+}

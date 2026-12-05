@@ -1,0 +1,12 @@
+.project-category{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 24px;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--text-primary-color);
+}

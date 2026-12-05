@@ -1,0 +1,73 @@
+.project-card-container {
+    width: 100%;
+}
+
+.project-card-container ::deep .project-card {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 24px;
+    padding: 24px;
+    border-radius: var(--plask-border-radius);
+    background-color: var(--plask-color);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.1s ease-out;
+}
+
+.project-card-container ::deep .project-card:hover {
+    background-color: var(--plask-color-hover);
+    transition: none;
+}
+
+.project-card-container ::deep .project-card:focus,
+.project-card-container ::deep .project-card:active,
+.project-card-container ::deep .project-card.active {
+    background-color: var(--plask-color);
+    transition: none;
+}
+
+.project-description-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    padding: 10px;
+}
+
+.project-card-project-name {
+    font-weight: 700;
+    font-size: 28px;
+    color: var(--text-primary-color);
+    line-height: normal
+}
+
+.project-card-platform {
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--text-secondary-color);
+}
+
+.project-card-description {
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--text-primary-color);
+}
+
+.project-card-project-link {
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--text-secondary-color);
+}
+
+.project-card-platform,
+.project-card-description,
+.project-card-project-link
+{
+    line-height: normal
+}
+
+.project-image{
+    width: 180px;
+    height: 180px;
+}
