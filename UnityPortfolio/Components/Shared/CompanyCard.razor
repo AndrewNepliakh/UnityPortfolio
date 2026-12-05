@@ -1,0 +1,15 @@
+<div class="company-card-container">
+    <NavLink class="company-card">
+        <span class="company-card-company-name">@CompanyName</span>
+        <span class="company-card-period">@Period</span>
+        <span class="company-card-job-title">@JobTitle</span>
+        <span class="company-card-description">@Description</span>
+    </NavLink>
+</div>
+
+@code {
+    [Parameter] public string CompanyName { get; set; } = string.Empty;
+    [Parameter] public string Period { get; set; } = string.Empty;
+    [Parameter] public string JobTitle { get; set; } = string.Empty;
+    [Parameter] public string Description { get; set; } = string.Empty;
+}

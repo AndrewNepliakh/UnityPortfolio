@@ -1,0 +1,60 @@
+.company-card-container {
+    width: 100%;
+}
+
+.company-card-container ::deep .company-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+    padding: 24px;
+    border-radius: var(--plask-border-radius);
+    background-color: var(--plask-color);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.1s ease-out;
+}
+
+    .company-card-container ::deep .company-card:hover {
+        background-color: var(--plask-color-hover);
+        transition: none;
+    }
+    
+    .company-card-container ::deep .company-card:focus,
+    .company-card-container ::deep .company-card:active, 
+    .company-card-container ::deep .company-card.active {
+        background-color: var(--plask-color);
+        transition: none;
+    }
+
+.company-card-company-name {
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--text-primary-color);
+    line-height: normal
+}
+
+.company-card-period {
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--text-secondary-color);
+}
+
+.company-card-job-title {
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--text-primary-color);
+}
+
+.company-card-description {
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--text-primary-color);
+}
+
+.company-card-period,
+.company-card-job-title,
+.company-card-description 
+{
+    line-height: 34px;
+}

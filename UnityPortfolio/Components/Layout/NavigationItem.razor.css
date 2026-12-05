@@ -10,7 +10,7 @@
     width: 100%;
     height: 64px;
     gap: 10px;
-    border-radius: 8px;
+    border-radius: var(--plask-border-radius);
     cursor: pointer;
     text-decoration: none;
     transition: background-color 0.1s ease-out;

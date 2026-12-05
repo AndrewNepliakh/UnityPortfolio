@@ -19,6 +19,14 @@
     font-style: normal;
 }
 
+:root {
+    --plask-border-radius: 8px;
+    --plask-color: #F1F5F9;
+    --plask-color-hover: #D3E2F2;
+    --text-primary-color: #293746;
+    --text-secondary-color: #64748B;
+}
+
 html, body {
     font-family: "JetBrains Mono", monospace;
 }
