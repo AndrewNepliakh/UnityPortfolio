@@ -1,0 +1,20 @@
+.skill-tag {
+    display: flex;
+    flex-direction: row;
+    flex-shrink: 0;
+    white-space: nowrap;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 64px;
+    gap: 16px;
+    padding: 16px;
+    background-color: var(--plask-color);
+    border-radius: var(--plask-border-radius);
+}
+
+.skill-tag-title {
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--text-primary-color);
+}

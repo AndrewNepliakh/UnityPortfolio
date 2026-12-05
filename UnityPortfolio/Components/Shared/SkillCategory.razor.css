@@ -1,0 +1,21 @@
+.slill-category{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 24px;
+}
+
+.category-title {
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--text-primary-color);
+}
+
+.skill-tags {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    gap: 12px;
+}

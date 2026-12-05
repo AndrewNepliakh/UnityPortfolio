@@ -1,0 +1,13 @@
+<div class="slill-category">
+    <span class="category-title">@CategoryTitle</span>
+
+    <div class="skill-tags">
+        @ChildContent
+    </div>
+</div>
+
+@code{
+
+    [Parameter] public string CategoryTitle { get; set; } = string.Empty;
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+}
