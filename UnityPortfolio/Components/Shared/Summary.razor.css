@@ -5,15 +5,15 @@
 }
 
 .summary-text {
-    font-size: 24px;
+    font-size: 16px;
     font-weight: 400;
-    line-height: 36px;
+    line-height: 24px;
     color: #293746;
 }
 
 .summary-text-title {
-    font-size: 24px;
+    font-size: 16px;
     font-weight: 700;
-    line-height: 36px;
+    line-height: 24px;
     color: #293746;
 }

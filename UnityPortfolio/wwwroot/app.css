@@ -24,7 +24,7 @@
     
     --plask-color: #F1F5F9;
     --plask-color-hover: #D3E2F2;
-    --plask-border-radius: 8px;
+    --plask-border-radius: 5px;
     
     --text-primary-color: #293746;
     --text-secondary-color: #64748B;
@@ -102,7 +102,7 @@ h1:focus {
 {
     background-color: var(--plask-color);
     border-radius: var(--plask-border-radius);
-    box-shadow: 0px 6px 8px 0px var(--shadow-color);
+    box-shadow: 0px 4px 5px 0px var(--shadow-color);
 }
 
 .plask:hover

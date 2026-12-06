@@ -7,8 +7,8 @@
     flex-direction: row;
     align-items: center;
     width: 100%;
-    gap: 16px;
-    padding: 24px;
+    gap: 11px;
+    padding: 16px;
     cursor: pointer;
     text-decoration: none;
     transition: background-color 0.1s ease-out;
@@ -27,26 +27,26 @@
 
 .company-card-company-name {
     font-weight: 700;
-    font-size: 32px;
+    font-size: 21px;
     color: var(--text-primary-color);
     line-height: normal
 }
 
 .company-card-period {
     font-weight: 500;
-    font-size: 24px;
+    font-size: 16px;
     color: var(--text-secondary-color);
 }
 
 .company-card-job-title {
     font-weight: 500;
-    font-size: 24px;
+    font-size: 16px;
     color: var(--text-primary-color);
 }
 
 .company-card-description {
     font-weight: 400;
-    font-size: 20px;
+    font-size: 13px;
     color: var(--text-secondary-color);
 }
 
@@ -54,7 +54,7 @@
 .company-card-job-title,
 .company-card-description 
 {
-    line-height: 34px;
+    line-height: 23px;
 }
 
 .right-bar {
@@ -65,8 +65,8 @@
 }
 
 .link-icon {
-    width: 32px;
-    height: 32px;
+    width: 21px;
+    height: 21px;
     mask-image: url('/images/LinkIcon.svg');
     mask-size: contain;
     mask-repeat: no-repeat;
@@ -80,8 +80,8 @@
     }
 
 .company-icon {
-    width: 64px;
-    height: 64px;
+    width: 43px;
+    height: 43px;
     align-self: flex-start;
     border-radius: var(--plask-border-radius);
 }

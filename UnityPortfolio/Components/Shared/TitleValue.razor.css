@@ -2,13 +2,13 @@
 {
     display: flex;
     flex-direction: row;
-    gap: 5px;
+    gap: 3px;
     align-items: flex-start;
 }
 
 .v-title
 {
-    font-size: 26px;
+    font-size: 17px;
     font-weight: bold;
 }
 

@@ -6,8 +6,8 @@
     display: flex;
     flex-direction: row;
     width: 100%;
-    gap: 44px;
-    padding: 24px;
+    gap: 29px;
+    padding: 16px;
     align-items: center;
     cursor: pointer;
     text-decoration: none;
@@ -25,24 +25,24 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    gap: 8px;
+    gap: 5px;
 }
 
 .content-card-title {
     font-weight: 700;
-    font-size: 28px;
+    font-size: 19px;
     color: var(--text-primary-color);
 }
 
 .content-card-value {
     font-weight: 500;
-    font-size: 24px;
+    font-size: 16px;
     color: var(--text-secondary-color);
 }
 
 .copy-text {
     font-weight: 500;
-    font-size: 20px;
+    font-size: 13px;
     color: var(--text-transparent-color);
 }
 
@@ -51,14 +51,14 @@
     }
 
 .contact-icon {
-    width: 48px;
-    height: 48px;
+    width: 32px;
+    height: 32px;
     color: var(--text-primary-color);
 }
 
 .link-icon {
-    width: 32px;
-    height: 32px;
+    width: 21px;
+    height: 21px;
     mask-image: url('/images/LinkIcon.svg');
     mask-size: contain;
     mask-repeat: no-repeat;

@@ -3,16 +3,16 @@
     flex-direction: column;
     align-items: center;
     min-height: 100vh;
-    padding-top: 10px;
-    gap: 10px;
+    padding-top: 7px;
+    gap: 7px;
     
     background-image:
             url("/images/UnityPattern.svg"),
             url("/images/UnityPattern.svg"),
             linear-gradient(180deg, #EBEBEB, #CECECE);
 
-    background-size: 900px 900px, 900px 900px, cover;
-    background-position: -150px 0px, 300px 450px, center;
+    background-size: 600px 600px, 600px 600px, cover;
+    background-position: -100px 0px, 200px 300px, center;
     background-repeat: repeat, repeat, no-repeat;
     background-attachment: fixed;
 }
@@ -20,14 +20,14 @@
 .a4-container {
     display: flex;
     flex-direction: row;
-    width: 1260px;
-    min-height: 1782px;
-    box-shadow: 8px 8px 32px 0px rgba(0, 0, 0, 0.25);
+    width: 840px;
+    flex: 1;
+    box-shadow: 5px 5px 21px 0px rgba(0, 0, 0, 0.25);
 }
 
 main {
     flex: 1;
-    padding: 60px;
+    padding: 40px;
     background-color: #ffffff;
 }
 
@@ -36,21 +36,21 @@ main {
     flex-direction: column;
     flex-shrink: 0;
     align-items: center;
-    width: 420px;
+    width: 280px;
     background-color: #293746;
-    padding: 60px 40px;
-    gap: 40px;
+    padding: 40px 27px;
+    gap: 27px;
 }
 
 .name-title{
     color: #ffffff;
     font-weight: bold; 
-    font-size: 36px;
+    font-size: 24px;
 }
 
 .avatar{
-    width: 240px;
-    height: 240px;
+    width: 160px;
+    height: 160px;
 }
 
 #blazor-error-ui {

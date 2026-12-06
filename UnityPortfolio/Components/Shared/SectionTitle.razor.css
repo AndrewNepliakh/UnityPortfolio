@@ -1,4 +1,5 @@
 .section-title {
     font-weight: 700;
-    color: #293746
+    font-size: 28px;
+    color: var(--text-primary-color);
 }
