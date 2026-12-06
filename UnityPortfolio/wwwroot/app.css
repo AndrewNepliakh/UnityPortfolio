@@ -37,6 +37,10 @@ html, body {
     font-family: "JetBrains Mono", monospace;
 }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 a, .btn-link {
     color: #006bb7;
 }

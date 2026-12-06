@@ -3,9 +3,18 @@
     flex-direction: column;
     align-items: center;
     min-height: 100vh;
-    background-image: linear-gradient(180deg, #EBEBEB, #CECECE);
     padding-top: 10px;
     gap: 10px;
+    
+    background-image:
+            url("/images/UnityPattern.svg"),
+            url("/images/UnityPattern.svg"),
+            linear-gradient(180deg, #EBEBEB, #CECECE);
+
+    background-size: 900px 900px, 900px 900px, cover;
+    background-position: -150px 0px, 300px 450px, center;
+    background-repeat: repeat, repeat, no-repeat;
+    background-attachment: fixed;
 }
 
 .a4-container {
