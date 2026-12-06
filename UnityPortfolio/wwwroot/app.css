@@ -20,12 +20,17 @@
 }
 
 :root {
-    --plask-border-radius: 8px;
+    --primary-color: #293746;
+    
     --plask-color: #F1F5F9;
     --plask-color-hover: #D3E2F2;
+    --plask-border-radius: 8px;
+    
     --text-primary-color: #293746;
     --text-secondary-color: #64748B;
     --text-transparent-color: #D5D5D5;
+
+    --shadow-color: color-mix(in srgb, #578EC9 25%, transparent);
 }
 
 html, body {
@@ -87,4 +92,16 @@ h1:focus {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
+}
+
+.plask 
+{
+    background-color: var(--plask-color);
+    border-radius: var(--plask-border-radius);
+    box-shadow: 0px 6px 8px 0px var(--shadow-color);
+}
+
+.plask:hover
+{
+    box-shadow: none;
 }

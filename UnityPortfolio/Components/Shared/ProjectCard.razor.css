@@ -8,8 +8,6 @@
     width: 100%;
     gap: 24px;
     padding: 24px;
-    border-radius: var(--plask-border-radius);
-    background-color: var(--plask-color);
     cursor: pointer;
     text-decoration: none;
     transition: background-color 0.1s ease-out;

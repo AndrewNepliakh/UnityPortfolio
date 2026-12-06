@@ -9,13 +9,12 @@
     gap: 44px;
     padding: 24px;
     align-items: center;
-    background-color: var(--plask-color);
-    border-radius: var(--plask-border-radius);
     cursor: pointer;
     text-decoration: none;
     border: none;
     text-align: left;
     font-family: inherit;
+    transition: background-color 0.1s ease-out;
 }
 
     .contact-card-container ::deep .contact-card:hover {

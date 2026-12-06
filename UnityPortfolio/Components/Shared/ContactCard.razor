@@ -4,13 +4,13 @@
 <div class="contact-card-container">
     @if (IsLink)
     {
-        <a class="contact-card" href="@Link" target="_blank" rel="noopener noreferrer">
+        <a class="contact-card plask" href="@Link" target="_blank" rel="noopener noreferrer">
             @CardContent
         </a>
     }
     else
     {
-        <button class="contact-card" type="button" @onclick="CopyValue">
+        <button class="contact-card plask" type="button" @onclick="CopyValue">
             @CardContent
         </button>
     }
