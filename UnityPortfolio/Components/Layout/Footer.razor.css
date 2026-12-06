@@ -13,3 +13,16 @@
     font-weight: 400;
     color: white;
 }
+
+@media (max-width: 390px) {
+    .footer {
+        height: auto;
+        padding: 8px;
+    }
+
+    .footer-text {
+        font-size: 10px;
+        text-align: center;
+        line-height: 14px;
+    }
+}

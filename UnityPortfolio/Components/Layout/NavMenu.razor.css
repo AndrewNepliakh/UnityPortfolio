@@ -6,3 +6,12 @@
     height: auto;
     gap: 8px;
 }
+
+@media (max-width: 600px) {
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+}

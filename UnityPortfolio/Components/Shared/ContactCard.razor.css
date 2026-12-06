@@ -69,3 +69,46 @@
     .contact-card-container ::deep .contact-card:hover .link-icon {
         background-color: var(--text-primary-color);
     }
+
+
+@media (max-width: 600px) {
+    .contact-card-container ::deep .contact-card {
+        gap: 29px;
+        padding: 12px;
+    }
+
+    .contact-card-info {
+        min-width: 0;
+    }
+
+    .content-card-value {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-icon,
+    .link-icon,
+    .copy-text {
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 390px) {
+    .contact-card-container ::deep .contact-card {
+        gap: 14px;
+        padding: 10px;
+    }
+
+    .content-card-value {
+        font-size: 12px;
+    }
+
+    .contact-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .copy-text {
+        font-size: 10px;
+    }
+}

@@ -7,13 +7,31 @@
 
 .info-row-label {
     width: 160px;
+    flex-shrink: 0;
     font-weight: 400;
     font-size: 16px;
-    color: #64748B;
+    color: var(--text-secondary-color);
 }
 
 .info-row-value {
+    flex: 1;
+    min-width: 0;
     font-weight: 400;
     font-size: 16px;
-    color: #293746;
+    color: var(--text-primary-color);
+}
+
+@media (max-width: 390px) {
+    .info-row {
+        gap: 8px;
+    }
+
+    .info-row-label {
+        width: 100px;
+    }
+
+    .info-row-label,
+    .info-row-value {
+        font-size: 14px;
+    }
 }
